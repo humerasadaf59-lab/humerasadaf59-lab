@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-## Hi, I'm Humera
+## Hi, I'm umera
 
 Learning C | RTOS | ARM Cortex-M
 
