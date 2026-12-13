@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!--
 **humerasadaf59-lab/humerasadaf59-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-## Hi, I'm umera
+## Hi, I'm Humera
 
 Learning C | RTOS | ARM Cortex-M
 
